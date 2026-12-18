@@ -4,6 +4,9 @@
 
 #include "esphome/components/wmbus_common/meters.h"
 #include "esphome/core/helpers.h"
+#if __has_include("esphome/core/alloc_helpers.h")
+#include "esphome/core/alloc_helpers.h"
+#endif
 
 #include "decode3of6.h"
 
